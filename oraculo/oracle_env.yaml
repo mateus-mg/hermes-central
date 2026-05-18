@@ -1,0 +1,13 @@
+mode: restricted
+taco_enabled: true
+blocked_actions:
+  - patch
+  - write_file
+  - delete_file
+  - deploy
+  - git_push
+  - git_merge
+  - pr_open
+  - pr_merge
+notes: |
+  Este arquivo define o ambiente do Oráculo para bloquear ações irreversíveis até aprovação de Kratos via Kanban/API.
